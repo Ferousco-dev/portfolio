@@ -216,7 +216,7 @@ export default function Work() {
                   aria-hidden="true"
                   className="transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none"
                 >
-                  →
+                 
                 </span>
               </a>
             ) : (
@@ -248,7 +248,7 @@ export default function Work() {
               aria-hidden="true"
               className="transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none"
             >
-              →
+             
             </span>
           </span>
         </a>
