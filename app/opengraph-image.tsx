@@ -72,7 +72,7 @@ export default async function OpengraphImage() {
               maxWidth: 860,
             }}
           >
-            I make buttons that actually work. Flutter, Next.js, React.
+            I make buttons that actually work.
           </div>
 
           <div

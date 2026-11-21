@@ -92,7 +92,7 @@ export function Footer() {
             F<span className="text-accent">.</span>
           </span>
           <p className="max-w-[34ch] text-[15px] leading-7 text-ink-muted">
-            I make buttons that actually work. Flutter, Next.js, React. Founder
+            I make buttons that actually work. Founder
             of Ferousco, building{" "}
             <a href={profile.site} target="_blank" rel="noopener noreferrer" className="text-ink">
               appmd.dev
