@@ -7,7 +7,7 @@ export default function PersonSchema() {
     name: profile.fullName,
     alternateName: profile.name,
     url: siteUrl,
-    image: `${siteUrl}/opengraph-image`,
+    image: `${siteUrl}/opengraph-image.jpg`,
     jobTitle: "Mobile software engineer",
     email: `mailto:${profile.email}`,
     address: {

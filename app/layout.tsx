@@ -1,36 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, DM_Sans, Caveat } from "next/font/google";
 import "./globals.css";
-import Nav from "@/components/nav";
-import Grain from "@/components/grain";
-import Splash from "@/components/splash";
-import { Footer } from "@/components/ui/footer-section";
 import { siteUrl } from "@/lib/profile";
 import PersonSchema from "@/components/person-schema";
-
-const fraunces = Fraunces({
-  variable: "--font-display",
-  subsets: ["latin"],
-});
-
-const dmSans = DM_Sans({
-  variable: "--font-body",
-  subsets: ["latin"],
-});
-
-const caveat = Caveat({
-  variable: "--font-hand",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Feranmi Oresajo — Mobile software engineer",
-    template: "%s — Feranmi Oresajo",
+    default: "Feranmi Oresajo | Software Engineer",
+    template: "%s | Feranmi Oresajo",
   },
   description:
-    "Mobile software engineer in Lagos, Nigeria. Swift, Kotlin and Flutter. Engineer at TestFlow (5,000+ users), ClassBook on the Play Store, 2026 hackathon winner with TapPay.",
+    "Software Engineer domain in mobile development. Live synced with Ferousco-dev/Ferousco-dev on GitHub.",
   applicationName: "Feranmi Oresajo",
   authors: [{ name: "Oluwaferanmi Oresajo", url: "https://github.com/Ferousco-dev" }],
   creator: "Oluwaferanmi Oresajo",
@@ -38,28 +18,25 @@ export const metadata: Metadata = {
     "Feranmi Oresajo",
     "mobile app developer",
     "Flutter developer",
-    "Kotlin developer",
-    "Swift developer",
-    "mobile developer Nigeria",
-    "mobile developer Lagos",
-    "TestFlow",
-    "ClassBook",
+    "Dart developer",
+    "MyDrop",
     "Ferousco",
+    "Ferousco-dev",
   ],
   openGraph: {
     type: "profile",
     siteName: "Feranmi Oresajo",
-    title: "Feranmi Oresajo — Mobile software engineer",
+    title: "Feranmi Oresajo | Software Engineer",
     description:
-      "Swift, Kotlin and Flutter. Engineer at TestFlow (5,000+ users), ClassBook on the Play Store, 2026 hackathon winner. Lagos, Nigeria.",
+      "Software Engineer domain in mobile development. Building performant, scalable mobile applications with Flutter and Dart.",
     url: "/",
     locale: "en_NG",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Feranmi Oresajo — Mobile software engineer",
+    title: "Feranmi Oresajo | Software Engineer",
     description:
-      "Swift, Kotlin and Flutter. Engineer at TestFlow (5,000+ users), ClassBook on the Play Store, 2026 hackathon winner.",
+      "Software Engineer domain in mobile development. Building performant, scalable mobile applications with Flutter and Dart.",
     creator: "@fer_nmi",
   },
   alternates: { canonical: "/" },
@@ -67,11 +44,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#faf6ee" },
-    { media: "(prefers-color-scheme: dark)", color: "#181611" },
-  ],
-  colorScheme: "light",
+  themeColor: "#020408",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({
@@ -80,17 +54,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${fraunces.variable} ${dmSans.variable} ${caveat.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col" suppressHydrationWarning>
+    <html lang="en" className="dark h-full antialiased" data-color-mode="dark" data-dark-theme="dark">
+      <body className="min-h-full flex flex-col bg-[#020408] text-[#f0f6fc]" suppressHydrationWarning>
         <PersonSchema />
-        <Splash />
-        <Grain />
-        <Nav />
         {children}
-        <Footer />
       </body>
     </html>
   );
